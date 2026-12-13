@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jorame I. Tutor — Computer Engineering Student</title>
+  <meta name="author" content="Jorame I. Tutor" />
+  <meta name="description" content="Jorame I. Tutor is a Computer Engineering student at Southern Leyte State University working on IoT, RFID, web basics and IT support. View projects, certificate, resume and contact details." />
+  <meta name="keywords" content="Jorame Tutor, Computer Engineering, IoT, ESP32, RFID, Flutter, Firebase, AutoCAD, CompTIA CySA+, Baybay City, Leyte" />
+  <meta name="theme-color" content="#0c1322" />
+  <meta property="og:title" content="Jorame I. Tutor — Computer Engineering Student" />
+  <meta property="og:description" content="IoT, RFID, web basics, AutoCAD and cybersecurity training." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Jorame I. Tutor, back to top">
+        <span class="brand-mark" aria-hidden="true">JT</span>
+        <span class="brand-name">Jorame Tutor</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#journey">Journey</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to light theme" title="Switch to light theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="availability"><span class="dot" aria-hidden="true"></span>wazzup</p>
+          <h1>Hi, I'm <span class="name">Jorame I. Tutor</span></h1>
+          <p class="role">Computer Engineering student building IoT, systems and software projects.</p>
+          <div class="cta-row">
+            <a class="btn" href="#projects">View my projects</a>
+            <a class="btn btn-ghost" href="#contact">Contact me</a>
+          </div>
+          <ul class="hero-meta" aria-label="Quick facts">
+            <li>Baybay City, Leyte</li>
+            <li>BS Computer Engineering</li>
+            <li>CompTIA CySA+ specialization</li>
+          </ul>
+        </div>
+
+        <!-- Project display: two animated project explainers with tab buttons (CSS only, no JavaScript needed) -->
+        <div class="hero-demo">
+          <div class="showcase" id="showcase">
+            <div class="sc-top">
+              <span class="sc-title">Project display</span>
+              <span class="sc-live"><span class="sc-led" aria-hidden="true"></span>Live</span>
+            </div>
+
+            <input class="sc-radio" type="radio" name="scTab" id="scTabRfid" checked />
+            <input class="sc-radio" type="radio" name="scTab" id="scTabKiosk" />
+            <div class="sc-tabs">
+              <label for="scTabRfid">RFID access</label>
+              <label for="scTabKiosk">Payment kiosk</label>
+            </div>
+
+            <!-- RFID access control -->
+            <div class="sc-panel sc-panel-rfid">
+              <div class="sc-stage" role="img" aria-label="Animation of the RFID access control project: a card is scanned, its ID is read and checked against the valid list, then access is granted or denied.">
+                <div class="rf">
+                  <div class="rf-lane">
+                    <span class="rf-card">
+                      <span class="rf-chip"></span>
+                      <span class="rf-uid"><span class="rf-uid-a">4F 2A 91 C3</span><span class="rf-uid-b">9B 17 E0 55</span></span>
+                    </span>
+                  </div>
+                  <div class="rf-reader">
+                    <span class="rf-wave"></span><span class="rf-wave rf-wave-2"></span>
+                    <span class="rf-led"></span>
+                    <div class="rf-screen">
+                      <span class="rf-msg rf-idle">Tap a card</span>
+                      <span class="rf-msg rf-read">Reading card...</span>
+                      <span class="rf-msg rf-ok">Access granted</span>
+                      <span class="rf-msg rf-no">Access denied</span>
+                    </div>
+                  </div>
+                </div>
+
+                <ol class="steps">
+                  <li style="--d:0.8s"><b>1</b><span>Scan the card</span></li>
+                  <li style="--d:1.6s"><b>2</b><span>Read the ID</span></li>
+                  <li style="--d:2.6s"><b>3</b><span>Check the list</span></li>
+                  <li style="--d:3.6s"><b>4</b><span>Allow or deny</span></li>
+                </ol>
+
+                <div class="rf-list">
+                  <span>Valid cards</span>
+                  <span class="rf-valid">4F 2A 91 C3</span>
+                </div>
+
+                <ol class="rf-log">
+                  <li class="rf-log-1"><span>4F 2A 91 C3</span><b class="ok">Granted</b></li>
+                  <li class="rf-log-2"><span>9B 17 E0 55</span><b class="no">Denied</b></li>
+                </ol>
+              </div>
+              <p class="sc-caption">The scanner reads each card and checks its ID against the list of valid cards. Valid cards are allowed to pass and invalid cards are denied.</p>
+            </div>
+
+            <!-- IoT payment kiosk -->
+            <div class="sc-panel sc-panel-kiosk">
+              <div class="sc-stage" role="img" aria-label="Animation of the payment kiosk: the bill acceptor sends the payment to the ESP32, which prints a receipt and saves the record in Firebase for the Flutter app.">
+                <div class="flow">
+                  <div class="node" style="--d:0s"><span class="node-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/></svg></span><span>Bill acceptor</span></div>
+                  <span class="wire"><i style="--d:0.4s"></i></span>
+                  <div class="node" style="--d:1.2s"><span class="node-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></span><span>ESP32</span></div>
+                  <span class="wire"><i style="--d:1.6s"></i></span>
+                  <div class="node" style="--d:2.4s"><span class="node-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></span><span>Firebase</span></div>
+                  <span class="wire"><i style="--d:2.8s"></i></span>
+                  <div class="node" style="--d:3.6s"><span class="node-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span><span>Flutter app</span></div>
+                </div>
+
+                <div class="ticker">
+                  <span style="--d:0s">Cash accepted</span>
+                  <span style="--d:2s">Receipt printed</span>
+                  <span style="--d:4s">Record saved</span>
+                </div>
+
+                <ul class="kx-status">
+                  <li class="kx-1">Paid</li>
+                  <li class="kx-2">Printed</li>
+                  <li class="kx-3">Synced</li>
+                </ul>
+              </div>
+              <p class="sc-caption">Tenants pay at the kiosk. The ESP32 runs the bill acceptor, printer and RFID, and Firebase syncs each record to the owner's mobile app.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title">About me</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>I'm Jorame, a Fourth-year Computer Engineering student at Southern Leyte State University, based in Baybay City, Leyte. My course sits between hardware and software, and that is where I enjoy working the most.</p>
+            <p>My thesis is an IoT-based payment kiosk for small-scale boarding houses. It combines an ESP32, a bill acceptor, a thermal printer and RFID with a Flutter mobile app and a Firebase Realtime Database. I also built an RFID access control system that checks each scanned card and grants or denies entry.</p>
+            <p>Outside of school I have taken AutoCAD freelance work since 2022 and I practice web basics with HTML, CSS, JavaScript and PHP. In 2026 I completed the CompTIA Cybersecurity Analyst (CySA+) specialization on Coursera, which gave me a working picture of security operations, vulnerability management and incident response.</p>
+          </div>
+
+          <aside class="facts" aria-label="Details">
+            <img class="avatar" src="jora.jpg" alt="Portrait of Jorame I. Tutor" width="160" height="160"
+                 onerror="this.onerror=null;this.src='assets/images/profile-placeholder.svg'" />
+            <dl>
+              <div><dt>University</dt><dd>Southern Leyte State University</dd></div>
+              <div><dt>Degree</dt><dd>BS Computer Engineering (2022 to present)</dd></div>
+              <div><dt>Focus</dt><dd>IT support, IoT, systems and software</dd></div>
+              <div><dt>Location</dt><dd>Plaridel, Baybay City, Leyte</dd></div>
+            </dl>
+          </aside>
+        </div>
+
+        <ul class="stats">
+          <li><strong>2022</strong><span>Started BS Computer Engineering and AutoCAD freelancing</span></li>
+          <li><strong>5</strong><span>Courses finished in the CompTIA CySA+ specialization</span></li>
+          <li><strong>2</strong><span>Hardware and software projects built, kiosk and RFID access</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <h2 class="section-title">Skills &amp; Tools</h2>
+        <p class="section-intro">Tools and technologies I use across web, apps, hardware and security.</p>
+
+        <div class="marquee" data-direction="left" aria-label="Skills: web, apps and design">
+          <ul class="marquee-track">
+            <li class="skill-tile"><span class="tile-icon tile-badge" aria-hidden="true">HTML</span><span class="tile-name">HTML</span></li>
+            <li class="skill-tile"><span class="tile-icon tile-badge" aria-hidden="true">CSS</span><span class="tile-name">CSS</span></li>
+            <li class="skill-tile"><span class="tile-icon tile-badge" aria-hidden="true">JS</span><span class="tile-name">JavaScript</span></li>
+            <li class="skill-tile"><span class="tile-icon tile-badge" aria-hidden="true">PHP</span><span class="tile-name">PHP</span></li>
+            <li class="skill-tile"><span class="tile-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><span class="tile-name">Front-end</span></li>
+            <li class="skill-tile"><span class="tile-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18z"/><path d="M2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg></span><span class="tile-name">Web design tools</span></li>
+            <li class="skill-tile"><span class="tile-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span><span class="tile-name">Flutter</span></li>
+            <li class="skill-tile"><span class="tile-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></span><span class="tile-name">Firebase</span></li>
+            <li class="skill-tile"><span class="tile-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17L17 3l4 4L7 21z"/><path d="M7 13l2 2M10 10l2 2M13 7l2 2"/></svg></span><span class="tile-name">AutoCAD</span></li>
+            <li class="skill-tile"><span class="tile-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 4v16"/></svg></span><span class="tile-name">Data handling</span></li>
+          </ul>
+        </div>
+
+        <div class="marquee" data-direction="right" aria-label="Skills: hardware, security and office">
+          <ul class="marquee-track">
+            <li class="skill-tile"><span class="tile-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></span><span class="tile-name">ESP32</span></li>
+            <li class="skill-tile"><span class="tile-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.8a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><path d="M12 20h.01"/></svg></span><span class="tile-name">RFID</span></li>
+            <li class="skill-tile"><span class="tile-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/></svg></span><span class="tile-name">Bill acceptor</span></li>
+            <li class="skill-tile"><span class="tile-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="9" rx="2"/><rect x="7" y="14" width="10" height="7"/></svg></span><span class="tile-name">Thermal printer</span></li>
+            <li class="skill-tile"><span class="tile-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span><span class="tile-name">Basic hardware</span></li>
+            <li class="skill-tile"><span class="tile-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><span class="tile-name">Security operations</span></li>
+            <li class="skill-tile"><span class="tile-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/></svg></span><span class="tile-name">Vulnerability management</span></li>
+            <li class="skill-tile"><span class="tile-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h.01"/></svg></span><span class="tile-name">Incident response</span></li>
+            <li class="skill-tile"><span class="tile-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.5 7.2L3 21l1.8-5.5A8 8 0 1 1 21 12z"/></svg></span><span class="tile-name">Reporting</span></li>
+            <li class="skill-tile"><span class="tile-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h6"/></svg></span><span class="tile-name">Microsoft Office</span></li>
+            <li class="skill-tile"><span class="tile-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg></span><span class="tile-name">System operations</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-intro">Two projects where I worked across hardware, software and data.</p>
+
+        <article class="project">
+          <div class="project-body">
+            <h3>IoT-based payment kiosk for boarding houses</h3>
+            <p class="project-sub">Capstone thesis, BS Computer Engineering</p>
+            <p>A kiosk with dual-mode rent collection and a mobile management system for small-scale boarding houses. Tenants pay at the kiosk, and the owner manages records from a mobile app. The system was deployed at Curtina's Boarding House in Sogod, Southern Leyte.</p>
+            <ul class="chips">
+              <li>ESP32</li><li>Bill acceptor</li><li>Thermal printer</li><li>RFID</li><li>Flutter</li><li>Firebase Realtime Database</li>
+            </ul>
+            <p class="project-team">Built with Mark Joven L. Declaro, Jaycob Buque and Niño V. Pagpaguitan.</p>
+          </div>
+
+          <div class="parts" aria-label="System parts">
+            <div class="part">
+              <h4>At the kiosk</h4>
+              <ul><li>ESP32 controller</li><li>Bill acceptor</li><li>Thermal printer</li><li>RFID reader</li></ul>
+            </div>
+            <div class="part">
+              <h4>In the cloud</h4>
+              <ul><li>Firebase Realtime Database</li></ul>
+            </div>
+            <div class="part">
+              <h4>On the phone</h4>
+              <ul><li>Flutter management app</li></ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-body">
+            <h3>RFID-based access control system</h3>
+            <p class="project-sub">School project</p>
+            <p>A scanner reads an RFID card and checks whether it is valid. Valid cards are granted access and invalid cards are denied. You can see the same logic running in the project display at the top of this page.</p>
+            <ul class="chips">
+              <li>RFID</li><li>Card validation</li><li>Access control</li>
+            </ul>
+          </div>
+          <div class="parts parts-single">
+            <div class="part">
+              <h4>How it decides</h4>
+              <ul><li>Scan the card</li><li>Check if it is valid</li><li>Valid: allow to pass</li><li>Invalid: deny access</li></ul>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section class="section section-alt" id="journey">
+      <div class="container">
+        <h2 class="section-title">Journey</h2>
+        <ol class="timeline">
+          <li>
+            <p class="when">2022 to present</p>
+            <h3>BS Computer Engineering</h3>
+            <p>Southern Leyte State University. Coursework and projects across programming, hardware and systems.</p>
+          </li>
+          <li>
+            <p class="when">2022 to present</p>
+            <h3>AutoCAD freelance</h3>
+            <p>Drafting and design work taken on alongside my studies.</p>
+          </li>
+          <li>
+            <p class="when">2025 to 2026</p>
+            <h3>CompTIA Cybersecurity Analyst (CySA+) CS0-003</h3>
+            <p>Five-course specialization on Coursera, completed on November 30, 2026.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section class="section" id="certificates">
+      <div class="container">
+        <h2 class="section-title">Certificates</h2>
+
+        <article class="cert">
+          <a class="cert-preview" href="cert.pdf" target="_blank" rel="noopener">
+            <img src="certi.png" alt="Coursera certificate: CompTIA Cybersecurity Analyst (CySA+) CS0-003 specialization, issued to Jorame Iligan Tutor" loading="lazy" />
+          </a>
+          <div class="cert-body">
+            <h3>CompTIA Cybersecurity Analyst (CySA+) CS0-003 Specialization</h3>
+            <p class="project-sub">Pearson on Coursera, November 30, 2026</p>
+            <p>A five-course program on detecting, analyzing and responding to cybersecurity threats.</p>
+            <ul class="course-list">
+              <li>Security Operations</li>
+              <li>Vulnerability Management</li>
+              <li>Incident Response and Management</li>
+              <li>Reporting and Communication</li>
+              <li>Certification Exam</li>
+            </ul>
+            <div class="cta-row">
+              <a class="btn btn-small" href="cert.pdf" target="_blank" rel="noopener">View certificate</a>
+              <a class="btn btn-small btn-ghost" href="https://coursera.org/verify/specialization/E2PQECVZHJ9D" target="_blank" rel="noopener">Verify on Coursera</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- RESUME -->
+    <section class="section section-alt" id="resume">
+      <div class="container resume-band">
+        <div>
+          <h2 class="section-title">Resume</h2>
+          <p class="section-intro">One page with my education, projects, skills and experience. References are available on request.</p>
+        </div>
+        <div class="cta-row">
+          <a class="btn" href="resume.pdf" download>Download resume</a>
+          <a class="btn btn-ghost" href="resume.pdf" target="_blank" rel="noopener">View in browser</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+
+        <div class="contact-grid">
+          <ul class="contact-list">
+            <li>
+              <span class="contact-label">Email</span>
+              <a href="mailto:JorameTutor@gmail.com">JorameTutor@gmail.com</a>
+            </li>
+            <li>
+              <span class="contact-label">Phone</span>
+              <a href="tel:+639072164343">0907 216 4343</a>
+            </li>
+            <li>
+              <span class="contact-label">Location</span>
+              <span>Plaridel, Baybay City, Leyte</span>
+            </li>
+            <!--
+              Add your social links here when you're ready, for example:
+              <li><span class="contact-label">GitHub</span><a href="https://github.com/your-username">github.com/your-username</a></li>
+              <li><span class="contact-label">LinkedIn</span><a href="https://www.linkedin.com/in/your-profile">linkedin.com/in/your-profile</a></li>
+            -->
+          </ul>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <label for="cName">Your name</label>
+            <input id="cName" name="name" type="text" autocomplete="name" required />
+
+            <label for="cEmail">Your email</label>
+            <input id="cEmail" name="email" type="email" autocomplete="email" required />
+
+            <label for="cMessage">Message</label>
+            <textarea id="cMessage" name="message" rows="5" required></textarea>
+
+            <button class="btn" type="submit">Send message</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Jorame I. Tutor. All rights reserved.</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <!-- Theme toggle (sun / moon button). Kept inline so it works even if js/main.js fails to load. -->
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var btn = document.getElementById("themeToggle");
+      if (!btn) return;
+
+      function apply(theme) {
+        var label = theme === "dark" ? "Switch to light theme" : "Switch to dark theme";
+        root.setAttribute("data-theme", theme);
+        btn.setAttribute("aria-label", label);
+        btn.title = label;
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute("content", theme === "dark" ? "#0c1322" : "#f6f7fb");
+      }
+
+      var saved = null;
+      try { saved = localStorage.getItem("theme"); } catch (e) { /* storage may be blocked */ }
+      apply(saved === "light" ? "light" : "dark");
+
+      btn.addEventListener("click", function (e) {
+        e.stopImmediatePropagation(); // so an older main.js handler cannot toggle it a second time
+        var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        apply(next);
+        try { localStorage.setItem("theme", next); } catch (err) { /* ignore */ }
+        btn.classList.remove("spin");
+        void btn.offsetWidth;
+        btn.classList.add("spin");
+      });
+    })();
+  </script>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
